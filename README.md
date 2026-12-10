@@ -98,6 +98,10 @@ The desktop version can be prototyped with an Elektron Digitakt II sending MIDI 
 
 Bug reports and pull requests are welcome. In particular, feedback on MIDI devices, tempo changes, display scaling, and macOS/Linux behavior is useful.
 
+## Development and AI assistance
+
+This project was developed with the assistance of OpenAI's ChatGPT. The concept, functional requirements, design decisions, and testing were directed by the project author. AI was used to generate, refine, and debug the implementation.
+
 ## License
 
 This project is distributed under the GNU General Public License v3.0 (GPL-3.0). See [LICENSE](LICENSE).
