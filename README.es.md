@@ -98,6 +98,10 @@ La versión de escritorio puede probarse con un Elektron Digitakt II enviando MI
 
 Se aceptan reportes de errores y pull requests. Son especialmente útiles las pruebas con distintos dispositivos MIDI, cambios de tempo, escalado de pantalla y funcionamiento en macOS/Linux.
 
+## Desarrollo asistido por IA
+
+Este proyecto fue desarrollado con la asistencia de ChatGPT de OpenAI. El concepto, los requisitos funcionales, las decisiones de diseño y las pruebas fueron dirigidos por el autor del proyecto. La IA se utilizó para generar, mejorar y depurar la implementación.
+
 ## Licencia
 
 Este proyecto se distribuye bajo la Licencia Pública General de GNU versión 3.0 (GPL-3.0). Consultá [LICENSE](LICENSE).
