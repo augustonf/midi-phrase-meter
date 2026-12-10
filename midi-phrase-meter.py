@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# MIDI Phrase Meter — developed with AI assistance (OpenAI ChatGPT).
+# See README.md for development notes and attribution.
 """
 Forello Phrase Meter — desktop prototype
 
