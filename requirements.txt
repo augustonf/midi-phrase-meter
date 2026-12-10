@@ -1,0 +1,2 @@
+pygame>=2.5,<3
+python-rtmidi>=1.5,<2
