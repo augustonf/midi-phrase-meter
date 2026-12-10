@@ -1,5 +1,7 @@
 # MIDI Phrase Meter
 
+**English** · [Español](README.es.md)
+
 A visual MIDI clock-driven phrase meter for tracking beats and 8/32-bar cycles.
 
 MIDI Phrase Meter displays three large counters with stepped circular progress indicators in a resizable 4:3 layout. It supports MIDI Clock from a connected instrument or controller, plus an internal mock clock for testing without hardware.
